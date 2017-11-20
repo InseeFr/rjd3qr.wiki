@@ -2,7 +2,7 @@
 Pour utiliser JDemetra+ il faut deux logiciels : JDemetra+ et Java.
 
 JDemetra+ est téléchargeable depuis le lien github de l'application : <https://github.com/jdemetra/jdemetra-app/releases>. Deux solutions pour l'installer : télécharger le fichier .exe qui nécessite des droits d'administrateur ou télécharger le .zip qui permet d'avoir une version portable du logiciel.   
-Attention : pour la seconde option ne pas télécharger le fichier `Source code (zip)` mais le fichier **jdemetra+-2.2.0.zip** (pour la version 2.2.0) :  
+Attention : pour la seconde option ne pas télécharger le fichier `Source code (zip)` mais le fichier **jdemetra-2.2.0.zip** (pour la version 2.2.0) :  
 ![](img/jdemetra.PNG)  
 Une fois le fichier téléchargé, il suffit de le dézipper : le logiciel se trouve alors dans le dossier `\nbdemetra\bin\`, ce sont les fichiers **nbdemetra.exe** (version 32-bit) et **nbdemetra64.exe** (version 64-bit).
 
