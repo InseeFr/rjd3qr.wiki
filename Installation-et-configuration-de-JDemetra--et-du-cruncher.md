@@ -15,10 +15,10 @@ Pour installer une version portable de java on peut par exemple télécharger jP
 Pour lancer JDemetra+ avec cette nouvelle version de Java il faut :
 
 - créer un raccourci vers l'application ![](img/raccourci.png)   
-- faire un clique-droit sur le raccourci et ensuite cliquer sur « Propriétés ». Il reste alors à modifier la variable « Cible » en ajoutant le paramètre suivant : `--jdkhome "[chemin du dossier Java64]"`.  
+- faire un clique-droit sur le raccourci et ensuite cliquer sur « Propriétés ». Il reste alors à modifier la variable « Cible » en ajoutant le paramètre suivant : `--jdkhome "chemin du dossier Java64"`.  
 ![](img/modif_cible.png)   
     
-    Par exemple, si JDemetra+ et jPortable sont installés sous `D:\Programmes\`, la variable Cible contiendra l'adresse `D:\Programmes\nbdemetra\bin\nbdemetra64.exe --jdkhome "D:\Programmes\Java64"`.      
+    Par exemple, si JDemetra+ et jPortable sont installés sous `D:\Programmes\`, la variable Cible contiendra l'adresse `"D:\Programmes\nbdemetra\bin\nbdemetra64.exe" --jdkhome "D:\Programmes\Java64"`.      
     Attention : le chemin du raccourci est absolu, il doit donc être modifié à chaque fois qu'un des répertoires racines de JDemetra+ ou jPortable est déplacé.
 
 # Installation du cruncher
