@@ -2,7 +2,7 @@
 Pour utiliser JDemetra+ il faut deux logiciels : JDemetra+ et Java.
 
 JDemetra+ est téléchargeable depuis le lien github de l'application : <https://github.com/jdemetra/jdemetra-app/releases>. Deux solutions pour l'installer : télécharger le fichier .exe qui nécessite des droits d'administrateur ou télécharger le .zip qui permet d'avoir une version portable du logiciel.   
-Attention : pour la seconde option ne pas télécharger le fichier `Source code (zip)` mais le fichier **jdemetra-2.2.0.zip** (pour la version 2.2.0) :  
+Attention : pour la seconde option ne pas télécharger le fichier `Source code (zip)` mais le fichier **jdemetra-version.zip** :  
 ![](img/jdemetra.PNG)  
 Une fois le fichier téléchargé, il suffit de le dézipper : le logiciel se trouve alors dans le dossier `\nbdemetra\bin\`, ce sont les fichiers **nbdemetra.exe** (version 32-bit) et **nbdemetra64.exe** (version 64-bit).
 
@@ -10,7 +10,7 @@ Une fois le fichier téléchargé, il suffit de le dézipper : le logiciel se tr
 ## Utilisation d'une version portable de Java
 Pour utiliser la version 2.2.0 de JDemetra+ il faut avoir la version 8 de Java (ou une version supérieure). Si l'on a pas cette version d'installée et que l'on n'a pas les droits d'administrateur pour installer Java il faut alors installer une version portable de Java et lancer JDemetra+ avec cette version de Java.
 
-Pour installer une version portable de java on peut par exemple télécharger jPortable depuis <https://portableapps.com/apps/utilities/java_portable> (bien installer jPortable 64-bit si l'on utilise la version 64-bit de JDemetra+) ou suivre l'astuce détaillée ici <http://www.kamran.fr/dotclear/index.php?post/2015/03/18/Installer-une-version-portable-de-Java-8-SDK-%28JDK8%29-sous-Windows>. 
+Pour installer une version portable de java on peut par exemple télécharger jPortable depuis <https://portableapps.com/apps/utilities/java_portable> (bien installer jPortable 64-bit si l'on utilise la version 64-bit de JDemetra+) ou suivre l'astuce détaillée [ici](<http://www.kamran.fr/dotclear/index.php?post/2015/03/18/Installer-une-version-portable-de-Java-8-SDK-%28JDK8%29-sous-Windows>). 
 
 Pour lancer JDemetra+ avec cette nouvelle version de Java il faut :
 
@@ -23,7 +23,7 @@ Pour lancer JDemetra+ avec cette nouvelle version de Java il faut :
 
 # Installation du cruncher [FR]
 
-Le cruncher (JWSACruncher) est un outil qui permet de mettre à jour un workspace de JDemetra+ à partir de la console, sans devoir ouvrir JDemetra+. La mise à jour d'un workspace peut alors se faire à partir d'un autre logiciel statistique (R ou SAS par exemple). La dernière version du cruncher peut être téléchargée ici <https://github.com/jdemetra/jwsacruncher/releases> (fichier **jwsacruncher-2.2.3.zip**) et les anciennes versions sont téléchargeables sous <https://github.com/jdemetra/jdemetra-core/releases>.
+Le cruncher (JWSACruncher) est un outil qui permet de mettre à jour un workspace de JDemetra+ à partir de la console, sans devoir ouvrir JDemetra+. La mise à jour d'un workspace peut alors se faire à partir d'un autre logiciel statistique (R ou SAS par exemple). La dernière version du cruncher peut être téléchargée [ici](<https://github.com/jdemetra/jwsacruncher/releases>) (fichier **jwsacruncher-2.2.3.zip**) et les anciennes versions sont téléchargeables sous <https://github.com/jdemetra/jdemetra-core/releases>.
 
 Si l'on utilise une version portable de Java (voir section précédente) il faut encore modifier certains paramètres pour utiliser le cruncher&nbsp;:  
 
@@ -36,7 +36,7 @@ Si l'on utilise une version portable de Java (voir section précédente) il faut
 To use JDemetra+ you must install two softwares: JDemetra+ and Java.
 
 JDemetra+ can be downloaded from github: <https://github.com/jdemetra/jdemetra-app/releases>. There are two ways to install it: via the .exe file if you have administrator rights on your computer, or via the .zip file to use the portable version.   
-Attention: with the latter option, do not download the file `Source code (zip)`, use the **jdemetra-2.2.3.zip** file (the latest version, as of 2022):  
+Attention: with the latter option, use the **jdemetra-version.zip** file, not the `Source code (zip)` file:  
 ![](img/jdemetra.PNG)  
 Once the file downloaded, unzip it. The software is in the `\nbdemetra\bin\` folder, files **nbdemetra.exe** (version 32-bit) et **nbdemetra64.exe** (version 64-bit).
 
