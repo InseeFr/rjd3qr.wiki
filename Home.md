@@ -5,7 +5,7 @@ Pour installer le package JDCruncheR il y a actuellement deux solutions. La prem
 # install.packages("devtools")
 devtools::install_github("InseeFr/JDCruncheR")
 ```
-L'inconvénient de cette méthode est que l'installation peut ne pas marcher en fonction du réseau internet car pour des raisons de sécurité il peut être nécessaire de configurer le proxy. Quelques méthodes pour le configurer sont détaillées dans la page [Configuration du proxy sous RStudio](https://github.com/InseeFr/JDCruncheR/wiki/Configuration-du-proxy-sous-RStudio). L'avantage de cette méthode est de s'assurer que l'on a bien installé la dernière version en ligne.
+L'inconvénient de cette méthode est que l'installation peut ne pas marcher en fonction du réseau internet car pour des raisons de sécurité il peut être nécessaire de configurer le proxy. Quelques méthodes pour le configurer sont détaillées dans la page [Configuration du proxy sous RStudio](https://github.com/InseeFr/JDCruncheR/wiki/The-proxy#configuration-du-proxy-sous-rstudio-fr). L'avantage de cette méthode est de s'assurer que l'on a bien installé la dernière version en ligne.
 
 La seconde solution est d'installer le package à partir du **.zip** ou du **.tar.gz** du package qui peuvent être téléchargés à l'adresse  <https://github.com/InseeFr/JDCruncheR/releases>. Cette solution ne nécessite pas de configuration de proxy mais l'on n'est pas assuré d'avoir la toute dernière version d'installée.
 
