@@ -1,4 +1,4 @@
-# [FR]
+# Configuration du proxy sous RStudio [FR]
 
 En fonction de l'ordinateur utilisé (mais surtout du réseau internet utilisé) il peut être nécessaire de configurer le proxy pour installer des packages depuis GitHub. Pour cela trois solutions :
 
@@ -21,7 +21,7 @@ En fonction de l'ordinateur utilisé (mais surtout du réseau internet utilisé)
     Il faudra relancer cette commande à chaque fois que la session de R est fermée.
 
 
-# [EN]
+# Proxy configuration with RStudio [EN]
 
 Depending on your computer (and most of all of the network you're connected to), the proxy might have to be configured packages can be installed from Github. There are three ways to do this:
 
